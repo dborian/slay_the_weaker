@@ -1,0 +1,78 @@
+header {
+    display: flex;
+    flex-direction: row;
+    background-color: #2C444F;
+    justify-content: space-between;
+    gap: 2rem;
+    align-items: center;
+    padding: 0.75rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+body {
+    margin: 0;
+}
+
+nav > ul {
+    display: flex;
+    flex-direction: row;
+}
+
+nav ul {
+    list-style: none;
+}
+
+.image-header {
+  width: auto;
+  height: 70px;
+}
+
+main {
+    display: flex;
+    align-content: center;
+    flex-direction: column;
+    background-color: #1B1726;
+}
+
+.presentation {
+    border: #2C444F 3px solid;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #252132;
+}
+
+footer {
+    background-color: #2C444F;
+}
+
+/* ===== Responsive : téléphone ===== */
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 0.5rem;
+        padding: 0.5rem 1rem;
+    }
+
+    .image-header {
+        height: 50px;
+    }
+
+    nav > ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+        padding: 0;
+    }
+
+    .presentation {
+        margin: 0 0.5rem;
+    }
+
+    .presentation img {
+        max-width: 100%;
+        height: auto;
+    }
+}
