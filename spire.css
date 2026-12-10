@@ -48,6 +48,38 @@ footer {
     background-color: #2C444F;
 }
 
+/* ===== Page soldat ===== */
+.titre-soldat {
+    border: #2C444F 3px solid;
+    max-width: 900px;
+    margin: 1.5rem auto;
+    padding: 0 1.5rem 1.5rem;
+    text-align: center;
+    background-color: #252132;
+}
+
+/* la fiche en pleine largeur */
+.image-soldier {
+    width: 100%;
+    height: auto;
+    vertical-align: top;
+}
+
+/* les deux images suivantes côte à côte */
+.image-soldier + .image-soldier {
+    width: calc(50% - 0.5rem);
+    margin-top: 1rem;
+}
+
+/* le footer du soldat est rangé comme le header */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    padding: 0.75rem 2rem;
+}
+
 /* ===== Responsive : téléphone ===== */
 @media (max-width: 700px) {
     header {
@@ -74,5 +106,20 @@ footer {
     .presentation img {
         max-width: 100%;
         height: auto;
+    }
+
+    .titre-soldat {
+        margin: 1rem 0.5rem;
+        padding: 0 1rem 1rem;
+    }
+
+    .image-soldier + .image-soldier {
+        width: 100%;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 0.5rem;
+        padding: 0.5rem 1rem;
     }
 }
