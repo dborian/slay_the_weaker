@@ -11,7 +11,7 @@ header {
     z-index: 10;
 }
 
-body {
+body { 
 	color: #F5CE34;
     margin: 0;
 }
@@ -29,6 +29,7 @@ nav ul {
   width: auto;
   height: 70px;
 }
+
 
 main {
     display: flex;
